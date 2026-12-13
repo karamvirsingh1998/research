@@ -32,8 +32,8 @@ Browse our collection of interactive system design demos:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/karamvirsingh1998/system-design-daily-demo.git
-   cd system-design-daily-demo
+   git clone https://github.com/karamvirsingh1998/research.git
+   cd research/system-design
    ```
 
 2. **Install dependencies:**

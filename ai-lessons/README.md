@@ -2,7 +2,7 @@
 
 Interactive, beginner-friendly explainers for the ideas behind modern AI. Each lesson starts with plain-language pictures and analogies, then goes all the way to the real math.
 
-**Live site:** https://karamvirsingh1998.github.io/making-ai-easy/
+**Live site:** https://karamvirsingh1998.github.io/research/ai-lessons/
 
 ## Lessons
 
