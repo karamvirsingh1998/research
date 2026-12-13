@@ -13,18 +13,7 @@ Each demo is a self-contained, interactive HTML page that explains a specific sy
 
 ## 📚 Available Demos
 
-Browse our collection of interactive system design demos:
-
-- [API Gateway - Request Transformation and Routing](demos/api_gateway___request_transformation_and_routing.html)
-- [API Rate Limiting - Leaky Bucket Algorithm](demos/api_rate_limiting___leaky_bucket_algorithm.html)
-- [Data Consistency - Eventual Consistency in Distributed Databases](demos/data_consistency___eventual_consistency_in_distributed_databases.html)
-- [Data Partitioning - Vertical Partitioning in Relational Databases](demos/data_partitioning___vertical_partitioning_in_relational_databases.html)
-- [Data Replication - Synchronous vs. Asynchronous Replication](demos/data_replication___synchronous_vs_asynchronous_replication.html)
-- [Data Serialization - Protocol Buffers vs JSON](demos/data_serialization___protocol_buffers_vs_json.html)
-- [Data Warehousing - Slowly Changing Dimensions Type 2](demos/data_warehousing___slowly_changing_dimensions_type_2.html)
-- [Dependency Injection - Constructor Injection vs Setter Injection](demos/dependency_injection___constructor_injection_vs_setter_injection.html)
-- [Service Discovery - DNS Based Service Registration](demos/service_discovery___dns_based_service_registration.html)
-- [Service Mesh - Sidecar Proxy Pattern](demos/service_mesh___sidecar_proxy_pattern.html)
+Browse all interactive system design demos in the [demo index](index.html).
 
 ## 🚀 Quick Start
 
