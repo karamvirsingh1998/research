@@ -58,7 +58,7 @@ Each interactive demo includes:
 ## 🏗️ Project Structure
 
 ```
-system-design-daily-demo/
+system-design/
 ├── demos/              # Interactive HTML demo files
 ├── server.py           # Local web server for browsing demos
 ├── generator.py        # Tool for generating new demos
